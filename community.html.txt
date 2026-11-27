@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get Involved - PHP</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/estil.css">
+</head>
+<body>
+
+  <header>
+    <div class="contenedor-menu">
+      <a href="index.html" class="logo">php</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="downloads.html">Downloads</a></li>
+          <li><a href="docs.html">Documentation</a></li>
+          <li><a href="community.html" class="activo">Get Involved</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <div class="buscador">
+        <input type="text" placeholder="Search docs">
+      </div>
+    </div>
+  </header>
+
+  <section class="cabecera-secundaria">
+    <div>
+      <h1>Get Involved</h1>
+      <p>Comunidad, conferencias y apoyo al desarrollo de PHP.</p>
+    </div>
+  </section>
+
+  <main>
+    <div class="tarjetas">
+      <div class="tarjeta">
+        <h3>The PHP Foundation</h3>
+        <p>Organizacion sin animo de lucro que apoya a los desarrolladores que mantienen el lenguaje PHP.</p>
+        <a href="about.html" class="boton-amarillo">Mas informacion</a>
+      </div>
+
+      <div class="tarjeta">
+        <h3>Proximas conferencias</h3>
+        <p>Eventos internacionales donde participan programadores de todo el mundo:</p>
+        <ul class="lista-conferencias">
+          <li>- phpday 2027</li>
+          <li>- Dutch PHP Conference 2027</li>
+          <li>- PHP Tek 2027</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Proyecto web responsivo · <a href="index.html">Volver al inicio</a></p>
+  </footer>
+
+</body>
+</html>

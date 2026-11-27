@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - PHP</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/estil.css">
+</head>
+<body>
+
+  <header>
+    <div class="contenedor-menu">
+      <a href="index.html" class="logo">php</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="downloads.html">Downloads</a></li>
+          <li><a href="docs.html">Documentation</a></li>
+          <li><a href="community.html">Get Involved</a></li>
+          <li><a href="about.html" class="activo">About</a></li>
+        </ul>
+      </nav>
+      <div class="buscador">
+        <input type="text" placeholder="Search docs">
+      </div>
+    </div>
+  </header>
+
+  <section class="cabecera-secundaria">
+    <div>
+      <h1>About</h1>
+      <p>Informacion sobre este proyecto web y formulario de contacto.</p>
+    </div>
+  </section>
+
+  <main>
+    <div class="tarjetas">
+      <div class="tarjeta">
+        <h3>Sobre esta web</h3>
+        <p>
+          Esta pagina es una adaptacion simplificada inspirada en php.net, creada con HTML5 y CSS3
+          utilizando una paleta de colores en verde oscuro y amarillo ambar.
+        </p>
+        <p>Cuenta con 5 paginas enlazadas, favicon y diseno adaptable a movil.</p>
+      </div>
+
+      <div class="tarjeta">
+        <h3>Contacto</h3>
+        <form action="index.html">
+          <label for="nombre">Nombre:</label>
+          <input type="text" id="nombre" name="nombre" required>
+
+          <label for="correo">Correo electronico:</label>
+          <input type="email" id="correo" name="correo" required>
+
+          <label for="mensaje">Mensaje:</label>
+          <textarea id="mensaje" name="mensaje" rows="3" required></textarea>
+
+          <button type="submit" class="boton-amarillo">Enviar</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Proyecto web responsivo · <a href="index.html">Volver al inicio</a></p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Documentation - PHP</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/estil.css">
+</head>
+<body>
+
+  <header>
+    <div class="contenedor-menu">
+      <a href="index.html" class="logo">php</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="downloads.html">Downloads</a></li>
+          <li><a href="docs.html" class="activo">Documentation</a></li>
+          <li><a href="community.html">Get Involved</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <div class="buscador">
+        <input type="text" placeholder="Search docs">
+      </div>
+    </div>
+  </header>
+
+  <section class="cabecera-secundaria">
+    <div>
+      <h1>Documentation</h1>
+      <p>Ejemplos basicos de sintaxis y novedades de PHP 8.6.</p>
+    </div>
+  </section>
+
+  <main>
+    <div class="tarjetas">
+      <div class="tarjeta">
+        <h3>Ejemplo basico en PHP</h3>
+        <p>Todo codigo PHP se escribe dentro de las etiquetas de apertura y cierre:</p>
+        <pre>&lt;?php
+  $nombre = "Alumno";
+  echo "Hola, " . $nombre;
+?&gt;</pre>
+      </div>
+
+      <div class="tarjeta">
+        <h3>Nueva funcion clamp()</h3>
+        <p>Permite limitar un numero entre un valor minimo y un valor maximo:</p>
+        <pre>&lt;?php
+  $nota = clamp(12, 0, 10);
+  echo $nota; // Muestra 10
+?&gt;</pre>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Proyecto web responsivo · <a href="index.html">Volver al inicio</a></p>
+  </footer>
+
+</body>
+</html>

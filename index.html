@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PHP - Portal Web</title>
+  <!-- Favicon del proyecto -->
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <!-- Enlace a la hoja de estilos -->
+  <link rel="stylesheet" href="css/estil.css">
+</head>
+<body>
+
+  <!-- Cabecera con logo, menu y buscador -->
+  <header>
+    <div class="contenedor-menu">
+      <a href="index.html" class="logo">php</a>
+
+      <nav>
+        <ul>
+          <li><a href="index.html" class="activo">Inicio</a></li>
+          <li><a href="downloads.html">Downloads</a></li>
+          <li><a href="docs.html">Documentation</a></li>
+          <li><a href="community.html">Get Involved</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="buscador">
+        <input type="text" placeholder="Search docs">
+      </div>
+    </div>
+  </header>
+
+  <!-- Bloque principal oscuro con logo grande y botones -->
+  <section class="hero">
+    <h1>php</h1>
+    <p>
+      A <strong>popular general-purpose scripting language</strong> that is especially suited to web development.
+      Fast, flexible and pragmatic, PHP powers everything from your blog to the most popular websites in the world.
+    </p>
+
+    <div class="botones">
+      <a href="docs.html" class="boton-amarillo">What's new in 8.6</a>
+      <a href="downloads.html" class="boton-borde">Download</a>
+    </div>
+
+    <!-- Lista horizontal de versiones -->
+    <div class="versiones">
+      <span><strong>8.6.0</strong> · <a href="docs.html">Changelog</a> · <a href="downloads.html">Upgrading</a></span>
+      <span><strong>8.5.13</strong> · <a href="docs.html">Changelog</a> · <a href="downloads.html">Upgrading</a></span>
+      <span><strong>8.4.28</strong> · <a href="docs.html">Changelog</a> · <a href="downloads.html">Upgrading</a></span>
+      <span><strong>8.3.37</strong> · <a href="docs.html">Changelog</a> · <a href="downloads.html">Upgrading</a></span>
+      <span><strong>8.2.36</strong> · <a href="docs.html">Changelog</a> · <a href="downloads.html">Upgrading</a></span>
+    </div>
+  </section>
+
+  <!-- Contenido dividido en dos columnas -->
+  <main>
+    <div class="columnas">
+
+      <!-- Columna izquierda: noticia principal -->
+      <article class="columna-izquierda">
+        <div class="titulo-noticia">
+          <h2>PHP 8.6.0 Released! &raquo;</h2>
+          <span class="fecha">19 Nov 2026</span>
+        </div>
+
+        <p>
+          The PHP development team announces the immediate availability of PHP 8.6.0.
+          This release marks a major update to the PHP language.
+        </p>
+
+        <p>PHP 8.6 comes with numerous improvements and new features such as:</p>
+
+        <ul>
+          <li>Partial Function Application</li>
+          <li>Default values for readonly properties</li>
+          <li>New <code>Io\Poll</code> API for monitoring streams</li>
+          <li>New <code>clamp()</code> function</li>
+          <li>New <code>\Time\Duration</code> class</li>
+          <li>New <code>SortDirection</code> enum</li>
+        </ul>
+
+        <p>See <a href="docs.html">what's new in PHP 8.6</a> for more highlights and examples.</p>
+      </article>
+
+      <!-- Columna derecha: fundacion y conferencias -->
+      <aside class="columna-derecha">
+        <div class="caja-lateral">
+          <h3>The PHP Foundation</h3>
+          <p>
+            The PHP Foundation is a collective of people and organizations, united in the mission
+            to ensure the long-term prosperity of the PHP language.
+          </p>
+          <a href="community.html" class="boton-amarillo">Donate</a>
+        </div>
+
+        <div class="caja-lateral">
+          <h3>Conferences calling for papers</h3>
+          <ul class="lista-conferencias">
+            <li><a href="community.html">phpday 2027</a></li>
+            <li><a href="community.html">Dutch PHP Conference 2027</a></li>
+            <li><a href="community.html">PHP Tek 2027</a></li>
+          </ul>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- Pie de pagina -->
+  <footer>
+    <p>Proyecto web responsivo · Practica HTML y CSS · <a href="about.html">Acerca de</a></p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Downloads - PHP</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/estil.css">
+</head>
+<body>
+
+  <!-- Menu superior -->
+  <header>
+    <div class="contenedor-menu">
+      <a href="index.html" class="logo">php</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="downloads.html" class="activo">Downloads</a></li>
+          <li><a href="docs.html">Documentation</a></li>
+          <li><a href="community.html">Get Involved</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <div class="buscador">
+        <input type="text" placeholder="Search docs">
+      </div>
+    </div>
+  </header>
+
+  <!-- Titulo de la seccion -->
+  <section class="cabecera-secundaria">
+    <div>
+      <h1>Downloads</h1>
+      <p>Versiones disponibles para descargar e instalar PHP.</p>
+    </div>
+  </section>
+
+  <!-- Tarjetas de versiones -->
+  <main>
+    <div class="tarjetas">
+      <div class="tarjeta">
+        <h3>PHP 8.6.0 (Actual)</h3>
+        <p>Ultima version publicada el 19 de noviembre de 2026 con nuevas funciones y mejoras.</p>
+        <a href="docs.html" class="boton-amarillo">Ver novedades</a>
+      </div>
+
+      <div class="tarjeta">
+        <h3>PHP 8.5.13</h3>
+        <p>Version estable recomendada para servidores en produccion que buscan estabilidad.</p>
+        <a href="docs.html" class="boton-amarillo">Ver cambios</a>
+      </div>
+
+      <div class="tarjeta">
+        <h3>PHP 8.4.28</h3>
+        <p>Rama con soporte de seguridad y correccion de errores para proyectos anteriores.</p>
+        <a href="docs.html" class="boton-amarillo">Guia de mejora</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Proyecto web responsivo · <a href="index.html">Volver al inicio</a></p>
+  </footer>
+
+</body>
+</html>
